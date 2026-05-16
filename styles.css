@@ -1,0 +1,113 @@
+body{
+    background-image: url('bg-stockedited.JPG');
+    background-size: cover;
+    background-repeat: no-repeat;
+  background-position: center;
+  align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 100vh;
+    color: aliceblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.description{
+    background-color: #1F5A60;
+      align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    outline: none;
+    border: 0px;
+    padding: 20px;  
+}
+.booking{
+    background-color: aliceblue;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 10px;
+    outline: none;
+    border: 0px;
+    
+}
+a{
+    text-decoration: none;
+    outline: none;
+    color: aliceblue;
+    font-size: 20px;
+}
+.bookbutt{
+    background-color: #4FB3B8;
+    padding: 20px;
+    border-radius: 67px;
+    outline: none;
+    border: 0px;
+    width: 200px;
+    font-weight: bolder;
+    
+}
+.homeiconimg{
+    height: 100px;
+    width: auto;
+}
+.homeicon{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    padding-top: 60px;
+}
+.homesub{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-size: 30px;
+    color: #1F5A60;
+}
+.footer{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    padding: 100px;
+}
+
+
+.booking-body{
+    height: 104vh;
+    margin: 0px;
+    padding: 0px;
+}
+.booking-header{
+    background-color: #1F5A60;
+    padding: 40px;
+    width: 196vh;
+    
+}
+.booking-header1{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.booking-listings{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    padding: 30px;
+}
+
+.about_body{
+    margin: 0px;
+    padding: 0px;
+    height: 104vh;
+}
+.about_header{
+    background-color: #1F5A60;
+    padding: 40px;
+    width: 196vh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
